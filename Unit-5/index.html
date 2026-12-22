@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sohrab Ansari - Portfolio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header h1 {
+            font-size: 32px;
+        }
+        nav {
+            margin-top: 15px;
+        }
+        nav a {
+            color: #dbeafe;
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        section {
+            background: #ffffff;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 6px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+        .skills-list li {
+            background-color: #dbeafe;
+            color: #1e40af;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: #64748b;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 id="studentName">Sohrab Ansari</h1>
+        <p id="studentRole">B.Tech CSE Student | Web &amp; Python Developer</p>
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a first-year B.Tech Computer Science and Engineering student (Section O) at
+                Rungta International Skills University, Bhilai. I build clean, responsive web pages
+                and console-based Python projects such as my Grocery Store Management System.
+            </p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <ul>
+                <li><strong>B.Tech in CSE (1st Year)</strong> – Rungta International Skills University, Bhilai</li>
+                <li><strong>Class 12th (Science – PCM &amp; Urdu)</strong> – Sri Yamuna Charai High School, BSEB (2026)</li>
+                <li><strong>Class 10th (Matriculation)</strong> – BSEB (2024)</li>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul class="skills-list" id="skillsList">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>Git &amp; GitHub</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p><strong>GitHub:</strong> <a id="githubLink" href="https://github.com/sohrabansari-ship-it" target="_blank">github.com/sohrabansari-ship-it</a></p>
+            <p><strong>Location:</strong> Bhilai, Chhattisgarh, India</p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Sohrab Ansari. Deployed via GitHub Pages.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
