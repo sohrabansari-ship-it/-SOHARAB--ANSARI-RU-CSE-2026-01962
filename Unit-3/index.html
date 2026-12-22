@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Card</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            background-color: #ffffff;
+            border: 2px solid #2563eb;
+            border-radius: 12px;
+            padding: 24px;
+            margin: 15px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 24px rgba(37, 99, 235, 0.25);
+        }
+
+        .card img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #1e3a8a;
+        }
+
+        .details h2 {
+            color: #1e3a8a;
+            margin-bottom: 8px;
+        }
+
+        .details p {
+            color: #334155;
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+
+        .badge {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 4px 10px;
+            background-color: #dbeafe;
+            color: #1e40af;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 550px) {
+            .card {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card" id="studentCard">
+        <img src="https://via.placeholder.com/150/1e3a8a/ffffff?text=SA" alt="Sohrab Ansari Photo">
+        <div class="details">
+            <h2>Sohrab Ansari</h2>
+            <p><strong>Course:</strong> B.Tech in Computer Science &amp; Engineering</p>
+            <p><strong>Section:</strong> O (1st Year)</p>
+            <p><strong>University:</strong> Rungta International Skills University, Bhilai</p>
+            <span class="badge">Active Student</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
