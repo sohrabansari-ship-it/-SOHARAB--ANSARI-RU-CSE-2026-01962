@@ -1,6 +1,6 @@
 # Web Development Practical Assignment
 
-- **Name:** Sohrab Ansari
+- **Name:** Soharab Ansari
 - **Branch / Section:** B.Tech CSE – Section O
 - **University:** Rungta International Skills University, Bhilai
 - **Roll Number:** RU-CSE-2026-01962
